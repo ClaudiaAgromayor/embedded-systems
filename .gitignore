@@ -1,0 +1,13 @@
+# MPLAB X / XC16 generated files
+build/
+dist/
+debug/
+.generated_files/
+nbproject/private/
+*.o
+*.o.d
+*.elf
+*.hex
+*.map
+*.cof
+defmplabxtrace.log*

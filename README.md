@@ -26,43 +26,15 @@ How the code is organised (about 500 lines in 5 modules):
 Notes:
 
 - It is a team project of three students (authors as in the header of `main.c`).
-- `config.c` and `config.h` (clock setup) were provided by the course and are not copied here; the ones in `P2.X/` are the same course library.
-- Not included: the compiled output and the MPLAB X project folders.
+- `config.c` and `config.h` (clock setup) were provided by the course and are not copied into `reflex-game/`; use the ones in `labs/lab2-digital-io/` (same course library).
+- Sources only: no compiled output or MPLAB X project files. Create a dsPIC33FJ32MC202 project with the XC16 compiler and add these files plus `config.c` and `config.h`.
 - Written for the course board; it has not been tested on other hardware.
 
-## Course laboratories (dsPIC33, embedded C)
-This course provided hands-on experience designing and coding in C embedded control systems, bridging hardware–software integration with concepts applicable to data acquisition, real-time processing, and automation. 
+## Course laboratories (`labs/`)
 
-## Laboratories: 
-### Lab 2 - Digital Inputs and Outputs: 
-Learn to program the microcontroller to read digital inputs from a pushbutton and control LEDs as digital outputs. Gain experience creating projects, configuring ports, and managing digital signals.
+The labs of the Electronic Systems course on the dsPIC33FJ32MC202 board. Only the source files are kept here (lab 2 and lab 4; lab 4 builds on the timer and PWM modules of lab 3).
 
-### Lab 3 - Timers and PWM: 
-Configure and use timers to generate precise timing signals and PWM outputs. Develop reusable timer functions and control LEDs and servomotors with varying frequencies and duty cycles.
+- `labs/lab2-digital-io/`: digital inputs and outputs. Read a pushbutton and drive LEDs; configure ports and manage digital signals.
+- `labs/lab4-interrupts/`: timers, PWM and interrupts. Reusable timer and PWM modules, and hardware interrupts to generate PWM signals and move LEDs and servomotors without blocking the main program.
 
-### Lab 4 - Interruptions: 
-Understand and implement hardware interrupts to handle simultaneous synchronous and asynchronous tasks efficiently. Use interrupts to generate PWM signals and control LEDs and servos without blocking the main program.
-
-### Lab 5 - Light Intensity Control: 
-Design a complete system with a light-dependent resistor and an incandescent bulb. Measure light intensity via ADC, linearize sensor output, and generate PWM signals to modulate bulb brightness according to ambient light levels.
-
-## Set up for laboratory:
-To set up each laboratory in general:
-
-1. Hardware Preparation:
-* Start by soldering the provided electronic components onto the PCB development board, including surface-mount and through-hole components. This board features a microcontroller (dsPIC33FJ32MC202) as the core.
-* Verify correct assembly by checking component placement and polarity.
-
-2. Software Setup:
-* Install the MPLAB® X IDE development environment (compatible with Windows, macOS, Linux).
-* Install the MPLAB XC16 compiler for 16-bit microcontrollers (specifically supports dsPIC33 family).
-
-3. Project Creation:
-* In MPLAB X IDE, create a new project selecting the dsPIC33FJ32MC202 microcontroller.
-* Configure the project with the XC16 compiler and licensed debugger programmer.
-
-4. Development Process:
-* Compile and link the programs into machine code.
-* Debug or simulate the program within MPLAB IDE before running on hardware.
-
-This workflow remains consistent across all labs, allowing you to progressively develop, test, and deploy embedded C applications on the development board.
+To build any of them: create an MPLAB X project for the dsPIC33FJ32MC202 with the MPLAB XC16 compiler, add the files of the folder, then compile, debug or simulate in MPLAB X and program the board.

@@ -1,6 +1,9 @@
-# dspic33-reflex-game
+# electronic-systems
 
-A reaction-time game on a dsPIC33FJ32MC202 microcontroller, written in embedded C (MPLAB X, XC16), plus the laboratories of the *Electronic Systems* course (M.Sc., ICAI, Universidad Pontificia Comillas).
+Embedded C on a dsPIC33FJ32MC202 microcontroller, from the *Electronic Systems* course (M.Sc., ICAI, Universidad Pontificia Comillas). The repository has two parts:
+
+- [`reflex-game/`](reflex-game): the final project, a reaction-time game with force sensors, a buzzer, LEDs and a display.
+- [`labs/`](labs): the course laboratories (digital inputs and outputs, timers, PWM and interrupts).
 
 ## The reflex game (`reflex-game/`)
 

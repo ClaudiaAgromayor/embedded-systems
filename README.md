@@ -1,4 +1,4 @@
-# electronic-systems
+# embedded-systems
 
 Embedded C on a dsPIC33FJ32MC202 microcontroller, from the *Electronic Systems* course (M.Sc., ICAI, Universidad Pontificia Comillas). The repository has two parts:
 
